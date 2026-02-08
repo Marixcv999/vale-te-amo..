@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VALE TE AMO</title>
+    <style>
+        body {
+            background: linear-gradient(#fff0f3, #ffe6eb);
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            color: #4a0e1a;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: red;
+            font-size: 3em;
+        }
+
+        .fecha {
+            font-size: 1.1em;
+            color: #7a1c2d;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #b11226;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .poema {
+            background: white;
+            padding: 20px;
+            margin: 25px 0;
+            border-left: 6px solid red;
+            border-radius: 8px;
+            font-style: italic;
+        }
+
+        .carta {
+            background: white;
+            padding: 30px;
+            margin-top: 40px;
+            border-radius: 12px;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #7a1c2d;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>VALE TE AMO</h1>
+    <p class="fecha">14 de febrero ❤️</p>
+</header>
+
+<div class="container">
+
+    <h2>Poemas para ti</h2>
+
+    <div class="poema">
+        Desde que llegaste a mi vida,<br>
+        el amor aprendió tu nombre,<br>
+        y mi corazón entendió<br>
+        dónde quiere quedarse.
+    </div>
+
+    <div class="poema">
+        Pensarte es fácil,<br>
+        quererte es natural,<br>
+        y tenerte en mi vida<br>
+        es mi mayor regalo.
+    </div>
+
+    <div class="poema">
+        Eres especial sin intentarlo,<br>
+        única sin proponértelo,<br>
+        y la razón de muchas<br>
+        de mis sonrisas.
+    </div>
+
+    <h2>Una carta para ti</h2>
+
+    <div class="carta">
+        Querida Vale:<br><br>
+
+        Hoy, 14 de febrero, quiero decirte lo que siento con el corazón.
+        Eres una persona muy especial para mí y alguien que llegó
+        a mi vida para cambiarla de la forma más bonita.<br><br>
+
+        Me haces sentir paz, alegría y amor.
+        Cada momento contigo se vuelve importante
+        y cada recuerdo a tu lado tiene un lugar especial en mi corazón.
+        Gracias por ser tú, por tu forma de ser y por existir.<br><br>
+
+        Este San Valentín quiero que sepas que te amo,
+        que te pienso y que me siento agradecido
+        por tenerte en mi vida. Ojalá sigamos compartiendo
+        muchos momentos más juntos.<br><br>
+
+        Con todo mi amor,<br>
+        ❤️
+    </div>
+
+</div>
+
+<footer>
+    Hecho con amor solo para ti 💕
+</footer>
+
+</body>
+</html>
